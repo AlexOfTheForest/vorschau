@@ -1,196 +1,187 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<meta name="robots" content="noindex, nofollow" />
-<title>American Nails · Nagelstudio in Leer — Website-Entwurf</title>
-<meta name="description" content="Website-Entwurf für American Nails, Mühlenstraße 21, 26789 Leer." />
-<meta name="theme-color" content="#111111" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>American Nails – Nagelstudio in Leer (Entwurf)</title>
+<meta name="description" content="Website-Entwurf für American Nails, Mühlenstraße 21, 26789 Leer.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-  :root{--bg:#111111;--bg2:#1C1C1C;--ink:#FAFAFA;--soft:#A3A3A3;--accent:#E63946;--accent2:#F1FAEE;--card:#1A1A1A;--line:#2E2E2E;
-    --head:"Bebas Neue",Georgia,serif;--body:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
-    --maxw:1140px;--pad:clamp(1.25rem,5vw,3.5rem);--ease:cubic-bezier(.22,.61,.36,1);}
-  *,*::before,*::after{box-sizing:border-box}
-  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-  body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);line-height:1.7;font-size:clamp(1rem,.96rem + .2vw,1.08rem);-webkit-font-smoothing:antialiased;overflow-x:hidden}
-  a{color:inherit;text-decoration:none}
-  h1,h2,h3{font-family:var(--head);font-weight:400;line-height:1.05;margin:0;letter-spacing:.02em}
-  :focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:3px}
-  .wrap{max-width:var(--maxw);margin-inline:auto;padding-inline:var(--pad)}
-  .demo-bar{background:var(--ink);color:var(--bg);font-size:.78rem;text-align:center;padding:.45rem 1rem;letter-spacing:.02em}
-  .demo-bar b{font-weight:700}
-  header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-  .nav{display:flex;align-items:center;justify-content:space-between;height:70px;gap:1rem}
-  .brand{font-family:var(--head);font-size:1.6rem;font-weight:400;line-height:1}
-  .brand small{display:block;font-family:var(--body);font-size:.62rem;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);margin-top:4px;font-weight:700}
-  .nav-links{display:flex;gap:1.8rem;align-items:center;font-weight:600;font-size:.92rem}
-  .nav-links a:not(.btn):hover{color:var(--accent)}
-  @media (max-width:760px){.nav-links a:not(.btn){display:none}}
-  .btn{display:inline-flex;align-items:center;gap:.55rem;padding:.9rem 1.6rem;border-radius:100px;font-weight:700;font-size:.92rem;border:1.5px solid transparent;transition:transform .25s var(--ease),background .25s,color .25s;cursor:pointer}
-  .btn svg{width:18px;height:18px}
-  .btn-primary{background:var(--accent);color:#111111}
-  .btn-primary:hover{transform:translateY(-2px)}
-  .btn-ghost{border-color:var(--line);color:var(--ink);background:transparent}
-  .btn-ghost:hover{border-color:var(--accent);color:var(--accent)}
-  .btn-sm{padding:.6rem 1.15rem;font-size:.85rem}
-  .eyebrow{display:inline-block;font-size:.74rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);margin-bottom:1rem}
-  .hero{padding-block:clamp(3rem,8vw,6rem);background:radial-gradient(ellipse at 85% 20%,var(--bg2),transparent 60%)}
-  .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:clamp(2rem,5vw,4rem)}
-  @media (max-width:860px){.hero-grid{grid-template-columns:1fr}.hero-art{max-width:360px;margin-inline:auto}}
-  .hero h1{font-size:clamp(3rem,8.5vw,7.5rem)}
-  .hero h1 em{font-style:normal;color:var(--accent);display:block}
-  .hero p.lead{font-size:1.12rem;color:var(--soft);max-width:32rem;margin:1.5rem 0 2rem}
-  .actions{display:flex;flex-wrap:wrap;gap:.8rem}
-  .facts{display:flex;flex-wrap:wrap;gap:1.6rem 2.4rem;margin-top:2.6rem;padding-top:1.6rem;border-top:1px solid var(--line);font-size:.9rem}
-  .facts span{display:block;font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--soft);font-weight:700}
-  .hero-art{width:100%;height:auto}
-  section{padding-block:clamp(4rem,9vw,6.5rem)}
-  .head{max-width:38rem;margin-bottom:clamp(2rem,5vw,3rem)}
-  .head h2{font-size:clamp(2.3rem,6vw,3.6rem)}
-  .head p{color:var(--soft);margin:.9rem 0 0}
-  .svc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem}
-  .svc{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:2rem;transition:transform .3s var(--ease),border-color .3s}
-  .svc:hover{transform:translateY(-4px);border-color:var(--accent)}
-  .svc-ic{width:52px;height:52px;border-radius:16px;background:var(--accent2);color:#111111;display:grid;place-items:center;margin-bottom:1.3rem}
-  .svc-ic svg{width:26px;height:26px}
-  .svc h3{font-size:1.55rem;margin-bottom:.5rem}
-  .svc p{margin:0;color:var(--soft);font-size:.96rem}
-  .why{background:var(--bg2)}
-  .why-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:2rem}
-  .why-item .n{font-family:var(--head);font-size:2.6rem;color:var(--accent);line-height:1}
-  .why-item h3{font-size:1.4rem;margin:.6rem 0 .4rem}
-  .why-item p{margin:0;color:var(--soft);font-size:.95rem}
-  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem}
-  @media (max-width:800px){.contact-grid{grid-template-columns:1fr}}
-  .card{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:clamp(1.6rem,4vw,2.5rem)}
-  .card h3{font-size:1.7rem;margin-bottom:1rem}
-  .row{display:flex;justify-content:space-between;gap:1rem;padding:.8rem 0;border-bottom:1px dashed var(--line)}
-  .row:last-child{border-bottom:0}
-  .row span:first-child{color:var(--soft)}
-  .row a{font-weight:700}
-  .row a:hover{color:var(--accent)}
-  .cta{text-align:center;background:var(--accent);color:#111111;border-radius:28px;padding:clamp(2.5rem,6vw,4rem) var(--pad)}
-  .cta h2{font-size:clamp(2.2rem,6vw,3.4rem)}
-  .cta p{opacity:.85;margin:.8rem auto 1.8rem;max-width:30rem}
-  .cta .btn{background:#111111;color:var(--accent)}
-  footer{padding-block:2.5rem;border-top:1px solid var(--line);font-size:.85rem;color:var(--soft)}
-  footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem}
-  .float-call{position:fixed;right:1rem;bottom:1rem;z-index:30;display:none;box-shadow:0 12px 30px -10px rgba(0,0,0,.45)}
-  @media (max-width:760px){.float-call{display:inline-flex}}
-  @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+  :root{--bg:#111111;--bg2:#1C1C1C;--ink:#FAFAFA;--soft:#A3A3A3;--accent:#E63946;--line:#2E2E2E;--card:#1A1A1A;--on:#111111;
+    --head:"Bebas Neue",Georgia,serif;--body:"Inter",Arial,sans-serif}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.65}
+  img{display:block;max-width:100%}
+  a{color:inherit}
+  h1,h2,h3{font-family:var(--head);font-weight:400;line-height:1.1;margin:0 0 .6em;text-transform:uppercase;letter-spacing:.02em;}
+  h2{font-size:2.6rem}
+  h3{font-size:1.3rem}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+  .small{font-size:.88rem;color:var(--soft)}
+  .demo{background:#222;color:#eee;font:13px/1.4 Arial,sans-serif;text-align:center;padding:6px 12px}
+
+  header{border-bottom:1px solid var(--line);background:var(--bg)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+  .logo{font-family:var(--head);font-size:1.45rem;font-weight:400;text-decoration:none;text-transform:uppercase;letter-spacing:.03em;}
+  nav a{text-decoration:none;margin-left:22px;font-size:.95rem}
+  nav a:hover{color:var(--accent)}
+  
+  @media(max-width:640px){nav a:not(:last-child){display:none}}
+
+  .btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:6px;font-weight:600;font-size:.97rem;text-decoration:none;border:1.5px solid transparent}
+  .btn-main{background:var(--accent);color:var(--on)}
+  .btn-main:hover{filter:brightness(1.08)}
+  .btn-line{border-color:var(--line);background:var(--card)}
+  .btn-line:hover{border-color:var(--accent)}
+  .btn-line-light{border-color:rgba(255,255,255,.7);color:#fff}
+  .sub{margin:0 0 8px;color:var(--accent);font-weight:600;font-size:.95rem}
+
+  /* photo hero */
+  .hero-photo{position:relative;height:min(78vh,640px);min-height:420px;color:#fff;display:flex;align-items:flex-end}
+  .hero-photo>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .hero-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.72),rgba(0,0,0,.1) 60%)}
+  .hero-photo-text{position:relative;z-index:1;padding-bottom:48px;width:100%}
+  .hero-photo .sub{color:#fff;opacity:.9}
+  .hero-photo h1{font-size:clamp(2.8rem,8vw,6.5rem);margin:0}
+  .intro{display:grid;grid-template-columns:1.5fr 1fr;gap:48px;padding-top:56px;padding-bottom:16px}
+  .intro p{margin:0}
+  @media(max-width:800px){.intro{grid-template-columns:1fr;gap:24px}}
+
+  /* split hero */
+  .hero-split{display:grid;grid-template-columns:1fr 1fr;min-height:560px;border-bottom:1px solid var(--line)}
+  .hero-split-text{padding:64px max(24px,calc((100vw - 1100px)/2 + 24px));padding-right:56px;display:flex;flex-direction:column;justify-content:center;background:var(--bg2)}
+  .hero-split h1{font-size:clamp(2.6rem,5.5vw,4.2rem);margin-bottom:.4em}
+  .lead{margin:0;max-width:34em}
+  .addr-line{margin:22px 0 0;font-size:.92rem;color:var(--soft)}
+  .hero-split-img img{width:100%;height:100%;object-fit:cover}
+  @media(max-width:800px){.hero-split{grid-template-columns:1fr}.hero-split-img{height:340px;order:-1}.hero-split-text{padding:40px 24px}}
+
+  /* centered hero */
+  .hero-center{text-align:center;padding-top:56px}
+  .hero-center h1{font-size:clamp(2.8rem,7vw,4.6rem);margin-bottom:.35em}
+  .hero-center .lead{margin:0 auto;max-width:36em}
+  .banner{width:100%;height:clamp(260px,42vw,460px);object-fit:cover;margin-top:44px;border-radius:4px}
+
+  .sec{padding-top:72px}
+  .sec-tight{padding-top:40px}
+  .box{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:24px 26px}
+  .box p{margin:0 0 8px}
+  .box-wide{display:grid;grid-template-columns:220px 1fr;gap:4px 32px;align-items:start}
+  .box-wide h3{grid-row:span 2;margin:0}
+  @media(max-width:640px){.box-wide{grid-template-columns:1fr}}
+
+  .svc-wrap{display:grid;grid-template-columns:1.3fr 1fr;gap:56px;align-items:start}
+  .svc-solo{grid-template-columns:1fr;max-width:720px;margin:0 auto}
+  .svc{list-style:none;padding:0;margin:0 0 14px;border-top:1px solid var(--line)}
+  .svc li{display:flex;justify-content:space-between;align-items:baseline;gap:20px;padding:16px 0;border-bottom:1px solid var(--line)}
+  .svc strong{display:block;font-size:1.08rem}
+  .svc span{color:var(--soft);font-size:.94rem}
+  .svc em{font-style:normal;color:var(--soft);font-size:.9rem;white-space:nowrap}
+  .svc-img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:4px}
+  @media(max-width:800px){.svc-wrap{grid-template-columns:1fr}.svc-img{display:none}}
+
+  .gal{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+  .gal img{width:100%;aspect-ratio:1;object-fit:cover}
+  @media(max-width:560px){.gal{grid-template-columns:repeat(2,1fr)}}
+
+  .contact{display:grid;grid-template-columns:1fr 1.3fr;gap:32px}
+  .contact dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:8px 20px}
+  .contact dt{color:var(--soft)}
+  .contact dd{margin:0}
+  .contact iframe{width:100%;height:100%;min-height:320px;border:0;border-radius:4px;filter:invert(.9) hue-rotate(180deg);}
+  @media(max-width:800px){.contact{grid-template-columns:1fr}}
+
+  footer{margin-top:80px;border-top:1px solid var(--line);padding:28px 0;font-size:.88rem;color:var(--soft)}
+  footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px}
+  .call-fab{position:fixed;right:14px;bottom:14px;display:none;z-index:9}
+  @media(max-width:640px){.call-fab{display:inline-flex}}
 </style>
 </head>
 <body>
-<div class="demo-bar"><b>Entwurf</b> · Website-Vorschlag für American Nails — nicht die offizielle Seite des Studios</div>
-
+<div class="demo">Entwurf: Website-Vorschlag für American Nails, nicht die offizielle Seite. Fotos sind Platzhalter.</div>
 <header>
   <div class="wrap nav">
-    <a class="brand" href="#top">American Nails<small>Nagelstudio</small></a>
-    <nav class="nav-links" aria-label="Hauptnavigation">
-      <a href="#leistungen">Leistungen</a>
-      <a href="#studio">Studio</a>
-      <a href="#kontakt">Kontakt</a>
-      <a class="btn btn-primary btn-sm" href="tel:+491748988288">Termin anfragen</a>
-    </nav>
+    <a class="logo" href="#">American Nails</a>
+    <nav><a href="#leistungen">Leistungen</a><a href="#bilder">Bilder</a><a href="#kontakt">Kontakt</a></nav>
   </div>
 </header>
+<main>
 
-<main id="top">
-  <section class="hero">
-    <div class="wrap hero-grid">
+  <section class="hero-photo">
+    <img src="https://images.unsplash.com/photo-1604654894611-6973b376cbde?w=1800&h=1100&q=75&auto=format&fit=crop" alt="" fetchpriority="high">
+    <div class="wrap hero-photo-text">
+      <p class="sub">Nagelstudio in Leer</p>
+      <h1>American Nails</h1>
+      <div class="btns">
+        <a class="btn btn-main" href="tel:+491748988288"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1.9.4 1.8.7 2.7a2 2 0 01-.5 2.1L8 9.8a16 16 0 006 6l1.3-1.3a2 2 0 012.1-.4c.9.3 1.8.6 2.7.7a2 2 0 011.7 2z"/></svg> 0174 8988288</a>
+        <a class="btn btn-line-light" href="https://wa.me/491748988288" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2a8.2 8.2 0 01-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.2 5.2 0 001.1 2.8 11.9 11.9 0 004.6 4c1.7.7 2.4.8 3.2.6a2.8 2.8 0 001.8-1.3 2.3 2.3 0 00.2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg> WhatsApp</a></div>
+    </div>
+  </section>
+  <section class="intro wrap">
+    <div class="intro-text"><h2>Willkommen</h2><p>American Nails in der Mühlenstraße 21 macht Gel, Acryl, French und Nail Art. Ob kurz und natürlich oder lang und auffällig, Sie sagen uns, was Sie möchten.</p></div>
+    <aside class="box">
+          <h3>Öffnungszeiten</h3>
+          <p>Termine nach telefonischer Vereinbarung oder per WhatsApp.</p>
+          <p class="small">Bitte sagen Sie kurz Bescheid, wenn Sie einen Termin nicht wahrnehmen können.</p></aside>
+  </section>
+
+
+  <section class="wrap sec" id="leistungen">
+    <div class="svc-wrap ">
       <div>
-        <span class="eyebrow">Nagelstudio · Leer</span>
-        <h1>Bold nails.<em>Leer style.</em></h1>
-        <p class="lead">American Nails — kräftige Farben, klare Formen und Nail Art mit Persönlichkeit. In der Mühlenstraße, mitten in Leer.</p>
-        <div class="actions">
-          <a class="btn btn-primary" href="tel:+491748988288"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1.9.4 1.8.7 2.7a2 2 0 01-.5 2.1L8 9.8a16 16 0 006 6l1.3-1.3a2 2 0 012.1-.4c.9.3 1.8.6 2.7.7a2 2 0 011.7 2z"/></svg> 0174 8988288</a>
-          <a class="btn btn-ghost" href="https://wa.me/491748988288" target="_blank" rel="noopener">WhatsApp</a>
-        </div>
-        <div class="facts">
-          <div><span>Adresse</span>Mühlenstraße 21</div>
-          <div><span>Ort</span>26789 Leer</div>
-          <div><span>Termine</span>nach Vereinbarung</div>
-        </div>
+        <h2>Leistungen</h2>
+        <ul class="svc">
+          <li><div><strong>Nageldesign</strong><span>Gel oder Acryl, French, Farbe, Glitzer, Nail Art</span></div><em>auf Anfrage</em></li>
+          <li><div><strong>Neumodellage &amp; Auffüllen</strong><span>Neues Set oder Auffüllen nach 3 bis 4 Wochen</span></div><em>auf Anfrage</em></li>
+        </ul>
+        <p class="small">Preise erfahren Sie telefonisch oder im Studio, je nach Länge und Aufwand.</p>
       </div>
-      <svg class="hero-art" viewBox="0 0 500 500" aria-hidden="true"><rect x="-200" y="-50" width="28" height="700" fill="#E63946" opacity="0.85" transform="rotate(25 250 250)"/><rect x="-120" y="-50" width="28" height="700" fill="#2a2a2a" opacity="0.7" transform="rotate(25 250 250)"/><rect x="-40" y="-50" width="28" height="700" fill="#2a2a2a" opacity="0.7" transform="rotate(25 250 250)"/><rect x="40" y="-50" width="28" height="700" fill="#E63946" opacity="0.85" transform="rotate(25 250 250)"/><rect x="120" y="-50" width="28" height="700" fill="#2a2a2a" opacity="0.7" transform="rotate(25 250 250)"/><rect x="200" y="-50" width="28" height="700" fill="#2a2a2a" opacity="0.7" transform="rotate(25 250 250)"/><rect x="280" y="-50" width="28" height="700" fill="#E63946" opacity="0.85" transform="rotate(25 250 250)"/><rect x="360" y="-50" width="28" height="700" fill="#2a2a2a" opacity="0.7" transform="rotate(25 250 250)"/><rect x="440" y="-50" width="28" height="700" fill="#2a2a2a" opacity="0.7" transform="rotate(25 250 250)"/>
-    <g transform="translate(130 70)">
-      <path d="M60 330 C40 250 40 190 60 150 L70 70 a18 18 0 0 1 36 0 L104 150 L112 40 a18 18 0 0 1 36 0 L146 150 L156 55 a18 18 0 0 1 36 0 L186 160 L200 95 a17 17 0 0 1 33 5 L222 205 C215 270 195 310 180 330 Z" fill="#F1FAEE" opacity=".9"/>
-      <rect x="73" y="52" width="28" height="36" rx="14" fill="#E63946"/>
-      <rect x="115" y="22" width="28" height="36" rx="14" fill="#E63946"/>
-      <rect x="159" y="37" width="28" height="36" rx="14" fill="#E63946"/>
-      <rect x="203" y="80" width="26" height="33" rx="13" fill="#E63946" transform="rotate(10 216 96)"/>
-    </g></svg>
+      <img class="svc-img" src="https://images.unsplash.com/photo-1758225490983-0fae7961e425?w=900&h=1100&q=75&auto=format&fit=crop" alt="" loading="lazy">
     </div>
   </section>
 
-  <section id="leistungen">
-    <div class="wrap">
-      <div class="head">
-        <span class="eyebrow">Leistungen</span>
-        <h2>Was wir für Sie tun</h2>
-        <p>Jede Behandlung beginnt mit einer kurzen Beratung — damit das Ergebnis genau zu Ihnen passt. Preise nennen wir Ihnen gern am Telefon.</p>
-      </div>
-      <div class="svc-grid">
-          <article class="svc"><div class="svc-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4l6 6-8.5 8.5a3 3 0 01-4.2 0l-1.8-1.8a3 3 0 010-4.2L14 4z"/><path d="M5.5 16.5L3 21l4.5-2.5"/></svg></div><h3>Nageldesign</h3><p>Gel, Acryl oder Naturnagel — von French bis Nail Art, ganz nach Ihrem Stil.</p></article>
-          <article class="svc"><div class="svc-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 21V11a4 4 0 018 0v10"/><path d="M8 13h8"/><path d="M10 7.5c.6-.9 1.2-1.5 2-1.5s1.4.6 2 1.5"/></svg></div><h3>Nagelstudio</h3><p>Modellage, Auffüllen und Pflege für dauerhaft schöne, gepflegte Nägel.</p></article>
-      </div>
+  <section class="wrap sec" id="bilder">
+    <h2>Bilder</h2>
+    <div class="gal">
+        <img src="https://images.unsplash.com/photo-1571290274554-6a2eaa771e5f?w=700&h=700&q=75&auto=format&fit=crop" alt="Beispielbild Nägel" loading="lazy">
+        <img src="https://images.unsplash.com/photo-1777288390469-828f8816231c?w=700&h=700&q=75&auto=format&fit=crop" alt="Beispielbild Nägel" loading="lazy">
+        <img src="https://images.unsplash.com/photo-1633955726992-2b7c0d2d2a69?w=700&h=700&q=75&auto=format&fit=crop" alt="Beispielbild Nägel" loading="lazy">
+        <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?w=700&h=700&q=75&auto=format&fit=crop" alt="Beispielbild Nägel" loading="lazy">
+        <img src="https://images.unsplash.com/photo-1602585578130-c9076e09330d?w=700&h=700&q=75&auto=format&fit=crop" alt="Beispielbild Nägel" loading="lazy">
+        <img src="https://images.unsplash.com/photo-1519014816548-bf5fe059798b?w=700&h=700&q=75&auto=format&fit=crop" alt="Beispielbild Nägel" loading="lazy">
     </div>
+    <p class="small">Platzhalterbilder. Hier kommen später Fotos aus dem Studio hin.</p>
   </section>
 
-  <section id="studio" class="why">
-    <div class="wrap">
-      <div class="head">
-        <span class="eyebrow">Studio</span>
-        <h2>Warum American Nails?</h2>
-      </div>
-      <div class="why-grid">
-        <div class="why-item"><div class="n">01</div><h3>Persönlich</h3><p>Sie werden mit Namen begrüßt — und Ihre Wünsche stehen im Mittelpunkt.</p></div>
-        <div class="why-item"><div class="n">02</div><h3>Mit Zeit</h3><p>Termine nach Vereinbarung, damit Sie nicht warten müssen und in Ruhe genießen können.</p></div>
-        <div class="why-item"><div class="n">03</div><h3>Mitten in Leer</h3><p>Mühlenstraße 21 — gut erreichbar und schnell gefunden.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <section id="kontakt">
-    <div class="wrap">
-      <div class="head">
-        <span class="eyebrow">Kontakt</span>
-        <h2>So erreichen Sie uns</h2>
-      </div>
-      <div class="contact-grid">
-        <div class="card">
-          <h3>Kontakt</h3>
-          <div class="row"><span>Telefon</span><a href="tel:+491748988288">0174 8988288</a></div>
-          <div class="row"><span>WhatsApp</span><a href="https://wa.me/491748988288" target="_blank" rel="noopener">Nachricht schreiben</a></div>
-          <div class="row"><span>Termine</span><span>nach Vereinbarung</span></div>
-        </div>
-        <div class="card">
-          <h3>Adresse</h3>
-          <div class="row"><span>Straße</span><span>Mühlenstraße 21</span></div>
-          <div class="row"><span>Ort</span><span>26789 Leer</span></div>
-          <div class="row"><span>Route</span><a href="https://www.google.com/maps/search/?api=1&query=American%20Nails%20M%C3%BChlenstra%C3%9Fe%2021%2026789%20Leer" target="_blank" rel="noopener">In Google Maps öffnen →</a></div>
+  <section class="wrap sec" id="kontakt">
+    <h2>Kontakt &amp; Anfahrt</h2>
+    <div class="contact">
+      <div>
+        <dl>
+          <dt>Adresse</dt><dd>Mühlenstraße 21<br>26789 Leer</dd>
+          <dt>Telefon</dt><dd><a href="tel:+491748988288">0174 8988288</a></dd>
+          <dt>WhatsApp</dt><dd><a href="https://wa.me/491748988288" target="_blank" rel="noopener">Nachricht schreiben</a></dd>
+          <dt>Termine</dt><dd>nach Vereinbarung</dd>
+        </dl>
+        <div class="btns">
+          <a class="btn btn-main" href="tel:+491748988288"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1.9.4 1.8.7 2.7a2 2 0 01-.5 2.1L8 9.8a16 16 0 006 6l1.3-1.3a2 2 0 012.1-.4c.9.3 1.8.6 2.7.7a2 2 0 011.7 2z"/></svg> Anrufen</a>
+          <a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&query=M%C3%BChlenstra%C3%9Fe%2021%2026789%20Leer" target="_blank" rel="noopener">Route in Google Maps</a>
         </div>
       </div>
-      <div class="cta" style="margin-top:1.5rem">
-        <h2>Lust auf schöne Nägel?</h2>
-        <p>Rufen Sie uns an — wir finden gemeinsam einen Termin, der zu Ihnen passt.</p>
-        <a class="btn" href="tel:+491748988288">Jetzt anrufen: 0174 8988288</a>
-      </div>
+      <iframe src="https://maps.google.com/maps?q=M%C3%BChlenstra%C3%9Fe%2021%2C%2026789%20Leer&z=16&output=embed" title="Karte" loading="lazy"></iframe>
     </div>
   </section>
 </main>
-
 <footer>
   <div class="wrap">
-    <span>© 2026 American Nails · Mühlenstraße 21, 26789 Leer</span>
-    <span>Impressum · Datenschutz (folgen mit der finalen Website)</span>
+    <span>American Nails · Mühlenstraße 21, 26789 Leer · 0174 8988288</span>
+    <span>Impressum · Datenschutz</span>
   </div>
 </footer>
-
-<a class="btn btn-primary float-call" href="tel:+491748988288" aria-label="Anrufen">Anrufen</a>
+<a class="btn btn-main call-fab" href="tel:+491748988288"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1.9.4 1.8.7 2.7a2 2 0 01-.5 2.1L8 9.8a16 16 0 006 6l1.3-1.3a2 2 0 012.1-.4c.9.3 1.8.6 2.7.7a2 2 0 011.7 2z"/></svg> Anrufen</a>
 </body>
 </html>
